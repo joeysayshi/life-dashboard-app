@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Scheme
+   LastUpgradeVersion = "2720"
+   version = "1.7">
+   <BuildAction
+      parallelizeBuildables = "YES"
+      buildImplicitDependencies = "YES">
+      <PostActions>
+         <ExecutionAction
+            ActionType = "Xcode.IDEStandardExecutionActionsCore.ExecutionActionType.ShellScriptAction">
+            <ActionContent
+               title = "Keep the build log"
+               scriptText = "# Runs after every build: keeps a copy of the build log beside the project.&#10;exec &gt; &quot;${PROJECT_DIR}/install.log&quot; 2&gt;&amp;1&#10;date&#10;echo &quot;Built ${FULL_PRODUCT_NAME} for ${PLATFORM_NAME} (${CONFIGURATION})&quot;&#10;LOGS=&quot;${BUILD_DIR%/Build/*}/Logs/Build&quot;&#10;mkdir -p &quot;${PROJECT_DIR}/.buildlogs&quot;&#10;# Xcode writes this build&apos;s log a moment after this script ends, so a background helper waits for it.&#10;(&#10;  sleep 8&#10;  L=$(ls -t &quot;${LOGS}&quot;/*.xcactivitylog 2&gt;/dev/null | head -1)&#10;  if [ -n &quot;$L&quot; ]; then&#10;    cp &quot;$L&quot; &quot;${PROJECT_DIR}/.buildlogs/latest.xcactivitylog&quot;&#10;    date &gt; &quot;${PROJECT_DIR}/.buildlogs/latest.stamp&quot;&#10;  fi&#10;) &gt;/dev/null 2&gt;&amp;1 &amp;&#10;">
+               <EnvironmentBuildable>
+                  <BuildableReference
+                     BuildableIdentifier = "primary"
+                     BlueprintIdentifier = "42AEFBAE01D2DFD981F7DA7D"
+                     BuildableName = "Life Dashboard.app"
+                     BlueprintName = "LifeDashboardPhone"
+                     ReferencedContainer = "container:LifeDashboardPhone.xcodeproj">
+                  </BuildableReference>
+               </EnvironmentBuildable>
+            </ActionContent>
+         </ExecutionAction>
+      </PostActions>
+      <BuildActionEntries>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "42AEFBAE01D2DFD981F7DA7D"
+               BuildableName = "Life Dashboard.app"
+               BlueprintName = "LifeDashboardPhone"
+               ReferencedContainer = "container:LifeDashboardPhone.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+      </BuildActionEntries>
+   </BuildAction>
+   <TestAction
+      buildConfiguration = "Debug"
+      selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
+      selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
+      shouldUseLaunchSchemeArgsEnv = "YES">
+      <Testables>
+      </Testables>
+   </TestAction>
+   <LaunchAction
+      buildConfiguration = "Debug"
+      selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
+      selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
+      launchStyle = "0"
+      useCustomWorkingDirectory = "NO"
+      ignoresPersistentStateOnLaunch = "NO"
+      debugDocumentVersioning = "YES"
+      debugServiceExtension = "internal"
+      allowLocationSimulation = "YES">
+      <BuildableProductRunnable
+         runnableDebuggingMode = "0">
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "42AEFBAE01D2DFD981F7DA7D"
+            BuildableName = "Life Dashboard.app"
+            BlueprintName = "LifeDashboardPhone"
+            ReferencedContainer = "container:LifeDashboardPhone.xcodeproj">
+         </BuildableReference>
+      </BuildableProductRunnable>
+   </LaunchAction>
+   <ProfileAction
+      buildConfiguration = "Release"
+      shouldUseLaunchSchemeArgsEnv = "YES"
+      savedToolIdentifier = ""
+      useCustomWorkingDirectory = "NO"
+      debugDocumentVersioning = "YES">
+      <BuildableProductRunnable
+         runnableDebuggingMode = "0">
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "42AEFBAE01D2DFD981F7DA7D"
+            BuildableName = "Life Dashboard.app"
+            BlueprintName = "LifeDashboardPhone"
+            ReferencedContainer = "container:LifeDashboardPhone.xcodeproj">
+         </BuildableReference>
+      </BuildableProductRunnable>
+   </ProfileAction>
+   <AnalyzeAction
+      buildConfiguration = "Debug">
+   </AnalyzeAction>
+   <ArchiveAction
+      buildConfiguration = "Release"
+      revealArchiveInOrganizer = "YES">
+   </ArchiveAction>
+</Scheme>

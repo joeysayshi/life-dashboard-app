@@ -42,6 +42,19 @@ Everything else (Calendar, Contacts, the microphone, controlling the screen) ask
 - 📱 **The iPhone app isn't downloadable yet.** It needs a paid Apple developer account to share.
 - 🧪 **It's a beta** made by one person in Sydney. Things change fast; see [what's new](https://joeysbarmitzvah.com/life-dashboard/).
 
+## Build it yourself
+
+The full source is here: open `LifeDashboard.xcodeproj` in Xcode 27 or later and press Run. The first build downloads the voice packages and needs Xcode's Metal toolchain (`xcodebuild -downloadComponent MetalToolchain`).
+
+| Folder | What's in it |
+| --- | --- |
+| `LifeDashboard/` | The Mac app (SwiftUI) |
+| `iPhone/` | The iPhone app, its share extension and widgets (set your own team and bundle IDs to run it) |
+| `Tools/` | Tests, the Stream Deck plugin and the relay server |
+| `Web/` | The web pages for using the Mac from a phone or another computer |
+
+The source is here to read and learn from; it isn't licensed for reuse.
+
 ## Updates
 
 New versions show up under [Releases](https://github.com/joeysayshi/life-dashboard-app/releases). Download the new zip and replace the old app.

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>With your Mac out of reach, Life Dashboard shows today's events from this iPhone's Calendar, and Joey can read and add events when you ask. Nothing leaves this iPhone except what you ask Joey about.</string>
+	<key>NSSupportsLiveActivities</key>
+	<true/>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.example.LifeDashboardPhone</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>lifedashboard-phone</string>
+			</array>
+		</dict>
+	</array>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Life Dashboard measures your Mac's Bluetooth signal so Tap In knows when you're in your room. It's sent only to your own Mac.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Life Dashboard shows this iPhone on the Find My tab on your Mac. Your location goes only to your own Mac.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>With Always, your Mac's Find My tab stays up to date when Life Dashboard isn't open. Your location goes only to your own Mac.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>bluetooth-central</string>
+		<string>fetch</string>
+	</array>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>com.example.LifeDashboardPhone.camera</string>
+	</array>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+</dict>
+</plist>

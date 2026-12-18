@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.joey.LifeDashboard</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>lifedashboard</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>Joey Conversation</string>
+			<key>CFBundleTypeIconFile</key>
+			<string>JoeyFile</string>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>LSHandlerRank</key>
+			<string>Owner</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>com.joey.LifeDashboard.joey</string>
+			</array>
+		</dict>
+	</array>
+	<key>UTExportedTypeDeclarations</key>
+	<array>
+		<dict>
+			<key>UTTypeIdentifier</key>
+			<string>com.joey.LifeDashboard.joey</string>
+			<key>UTTypeDescription</key>
+			<string>Joey Conversation</string>
+			<key>UTTypeIconFile</key>
+			<string>JoeyFile.icns</string>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.json</string>
+			</array>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>joey</string>
+				</array>
+			</dict>
+		</dict>
+	</array>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Life Dashboard shows today's events on your timeline and agenda. Events are only read, never changed.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Life Dashboard shows today's events on your timeline and agenda. Events are only read, never changed.</string>
+	<key>NSRemindersFullAccessUsageDescription</key>
+	<string>Life Dashboard lists reminders due today and lets you tick them off.</string>
+	<key>NSRemindersUsageDescription</key>
+	<string>Life Dashboard lists reminders due today and lets you tick them off.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>Life Dashboard lets you search your contacts, get in touch in one click, and see whose birthday is coming up. Contacts are only read, never changed.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Life Dashboard shows a photo you took on this date in past years on the Today screen. Photos are only read, never changed, and stay on this Mac.</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Life Dashboard controls Spotify and other apps when you press a button for it or ask Joey to.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Life Dashboard listens while you hold the microphone button to talk to Joey, and for “Hey Joey” if you switch that on. The Security Camera uses it when you listen in from your iPhone, and for sound in its clips.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Life Dashboard turns what you say to Joey into text on this Mac.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Life Dashboard checks whether your phone is nearby over Bluetooth, so Tap In doesn't photograph or report anyone while you're home.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Life Dashboard uses the camera to track your hand when Hand Mouse is on, to follow your hands over the desk for JARVIS mode's gestures, to watch your desk while Tap In's Away mode is on, and for the Security Camera. Hand Mouse and JARVIS record nothing; the Security Camera keeps a photo and a short clip on this Mac only when it's armed and something moves, or when you ask for one from your iPhone.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Life Dashboard looks in Downloads for your projects and for joey-server's settings.</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>Life Dashboard saves screenshots to the Desktop and lists projects kept there.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Life Dashboard lists projects kept in Documents.</string>
+</dict>
+</plist>

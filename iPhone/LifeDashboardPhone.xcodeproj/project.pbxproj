@@ -1,0 +1,894 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		117026C891D89E19C2C89CD4 /* JoeyChatGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8E56E964E71F6AAB440787E /* JoeyChatGrid.swift */; };
+		098566FD17C8CDAEBDFC28C7 /* PhoneEditors.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0043D188B691DBDF337B3AC /* PhoneEditors.swift */; };
+		A5013FF96EF8A80F82C05EB7 /* JournalScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 216A1ED7EF6771749751B8EA /* JournalScreen.swift */; };
+		2066F5916452A68370532587 /* MacTimers.swift in Sources */ = {isa = PBXBuildFile; fileRef = E41364B9063D81EBE3E92E7B /* MacTimers.swift */; };
+		9AA589EED178D67B8EAAAE74 /* AllScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A59E360C45A8EAE752417B /* AllScreens.swift */; };
+		655AE4FCBE0DB4365C1CC51A /* PhoneAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD225C98ACB2E254C1AC1F92 /* PhoneAccount.swift */; };
+		52097A93E4BF4DFAEA7FEAEC /* PhoneStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EDFD2D763CD72C6FB29C5E4 /* PhoneStore.swift */; };
+		2A2EA27ED79E11477CCF4DB5 /* PhoneWorld.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0566C2D769DE3F8A2F1D838 /* PhoneWorld.swift */; };
+		B0CC504681159067932151B6 /* PhoneBrain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59FF8A58030F51EA60E07CC7 /* PhoneBrain.swift */; };
+		3FDAE6CCBDD59AF13F5B08E2 /* MissionControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64318E032FEC5AE9619A2AF5 /* MissionControl.swift */; };
+		1C83BD531A008940066F6A6B /* PhoneJoeyScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0461EB6DE97673E5AAC91E41 /* PhoneJoeyScreen.swift */; };
+		6DBC3DA0C243C21604611AC0 /* PhoneSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = B73F02589C207765DA9B4EE6 /* PhoneSettings.swift */; };
+		D0118445FCA2772B9BC6C627 /* PhoneGoogleScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9865D01402D68C83D775C1D /* PhoneGoogleScreens.swift */; };
+		D861FF05FC8253C73368778A /* SyncMerge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 950CEC412DECB9665F709929 /* SyncMerge.swift */; };
+		7F6F97E18F175C503C8388D9 /* GoogleCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D46B9CD0ED26DAB4505BED6 /* GoogleCore.swift */; };
+		4C7C9E6555100A4BCDC94A67 /* JoeyShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20E5E471F43772FB09F16DD9 /* JoeyShared.swift */; };
+		D31F0734E49638944887E800 /* JoeyWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = F482C1879699D46B4D1AA3DD /* JoeyWidgets.swift */; };
+		72009449C512FE8E3664187C /* JoeyShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20E5E471F43772FB09F16DD9 /* JoeyShared.swift */; };
+		7771BC3B7AD32A4E8E03DD68 /* GoogleCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D46B9CD0ED26DAB4505BED6 /* GoogleCore.swift */; };
+		CF8E853A0E11A9404E165021 /* SharedPairing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DE9535F4F20DD774C7A9932 /* SharedPairing.swift */; };
+		039E56D0B351F6BB6EB7268E /* LinkSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62D8142CD84FACD16FD611A8 /* LinkSession.swift */; };
+		037CFFDB4A8701B3F554A868 /* LinkCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C34B2F911CF6B28C1DCAB8E /* LinkCore.swift */; };
+		E9A19E8156E795C3306865E1 /* LinkExtras.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF9D5BB8AF919A56C381BECF /* LinkExtras.swift */; };
+		178435F346279A40C3D6C876 /* JoeyWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 27855FC0491E2ABC18239016 /* JoeyWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		093E9AA5E1F67D5E40530CD9 /* PhoneLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 505198E9BDD00354E547CEB9 /* PhoneLocator.swift */; };
+		0A12CBDA0A3B82ECAD409863 /* HubScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = D54722D1D2AAD7BEBB7C5E7E /* HubScreens.swift */; };
+		0B82A5F8B2D12EC20374D4A2 /* MyPages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 879A88E65EE210652933C1F7 /* MyPages.swift */; };
+		12345072271A262E0B596589 /* LinkSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62D8142CD84FACD16FD611A8 /* LinkSession.swift */; };
+		13BD18E73786A95850FA8E18 /* WeatherScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF213FCB701BD43427A385D6 /* WeatherScreen.swift */; };
+		18CED69EE20FA9251204F7A9 /* Voice.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE507B4242E877C65708550C /* Voice.swift */; };
+		192A16101480073CDC431ABD /* LinkExtras.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF9D5BB8AF919A56C381BECF /* LinkExtras.swift */; };
+		1ED2B415497FE9C3EF41B886 /* GoogleHomeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8794BFBD47EEE0BE29EDBC4E /* GoogleHomeScreen.swift */; };
+		364C67D2AB5D151FEE708727 /* LinkCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C34B2F911CF6B28C1DCAB8E /* LinkCore.swift */; };
+		3771C1712CD7644A1F22F64A /* MoreScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6E1CAD714330505B694E8A4 /* MoreScreen.swift */; };
+		3920F49C870D6F60D1CD14E9 /* MacScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FA2DB19EDB5530DBBC13981 /* MacScreen.swift */; };
+		3AD3C70FA246F17928C2ECDB /* RemoteScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63F5ECD8180D2DB1AB92A085 /* RemoteScreen.swift */; };
+		48AFB67C878BDD05C846B04D /* SharedPairing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DE9535F4F20DD774C7A9932 /* SharedPairing.swift */; };
+		4AB79E2EE6723E20367FBE0F /* LifeDashboardPhoneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C084817DED95AA4FE5898B33 /* LifeDashboardPhoneApp.swift */; };
+		58F67B0E38F295E845F3169F /* ParcelsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5B6FC792556ADA79AE61A3 /* ParcelsScreen.swift */; };
+		5A92E0C47B1D3F86E2A4C910 /* CameraSound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D3F61A20B7C4E95A2D1C6F3 /* CameraSound.swift */; };
+		6465C92906FD29C58CEC6A3C /* LinkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D341BF3313874F9C83D6968 /* LinkClient.swift */; };
+		7410169FB6DE70C2D2902E74 /* CameraScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FED9591AE3348F43E12F0F7 /* CameraScreen.swift */; };
+		CCC6EB8EFF5438F8E3338C10 /* WorkComputerScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BBF9FB25DC46C90874A3EEE /* WorkComputerScreen.swift */; };
+		7672D5C451AACD328FFE121F /* LinkSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62D8142CD84FACD16FD611A8 /* LinkSession.swift */; };
+		7A3BD10E38D5A288DB27F6E5 /* AssistantScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = E775C6EA40730BEB80C0CBF9 /* AssistantScreen.swift */; };
+		7DC7CCF976379ECBDEA36C90 /* TodayScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39674D117FDCDB391F6BFA7B /* TodayScreen.swift */; };
+		811BBBB0D60C8BEE8EF470FD /* Look.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DF62CCD637675BE6DEA2A97 /* Look.swift */; };
+		832427EFF894464CF15ACAA4 /* Feed.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76B21D47E8E990C1A093433F /* Feed.swift */; };
+		838086257F85A3779D3875E5 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EB0F58926D479CB33E6804B /* Theme.swift */; };
+		89B0F54B74043CC764E4D09E /* FlickShare.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = FB6700A80B7BFE386B059317 /* FlickShare.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8C05AC8BA1388CE203691655 /* LinkExtras.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF9D5BB8AF919A56C381BECF /* LinkExtras.swift */; };
+		93C5A1F08E2B6D47A1C3E5B9 /* CameraAlerts.swift in Sources */ = {isa = PBXBuildFile; fileRef = E41B7C9D2A60F35B8C1D4E77 /* CameraAlerts.swift */; };
+		9B27FDEC494E129D5C8D5EF9 /* SharedPairing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DE9535F4F20DD774C7A9932 /* SharedPairing.swift */; };
+		A08D2BE5700EDBC52EEEC760 /* TranslateScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B85FC1CED57F30FC7B4F959 /* TranslateScreen.swift */; };
+		AAB0B62DD314F1E15394D054 /* PairingScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = E764AD4A48F584F2EF68EEC9 /* PairingScreen.swift */; };
+		BEF9B877300A13924A3E0793 /* MusicScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D9B0A89EC793FA75E3479A5 /* MusicScreen.swift */; };
+		C137610E49C6A9F3FF669E71 /* RoomReporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A31711AA814E0967D37770B /* RoomReporter.swift */; };
+		C2417F6EA1B29E294A090514 /* TrackpadScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE6984CFCF9CCB4877B2BB9A /* TrackpadScreen.swift */; };
+		D9C49B752CC5F8877C173AAA /* PhoneJoey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E77F6074B2457F9D4F24655 /* PhoneJoey.swift */; };
+		DB249DB9D0FF833647E29581 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6F9973165E2B0FD4A3AAC566 /* Assets.xcassets */; };
+		DEEBA1EA00F12E08C0ACC5E0 /* RoomsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79BCA47C789AB21763094884 /* RoomsScreen.swift */; };
+		E13B13109A66B95280A7056C /* WingmanScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FA11C83150169FD519FC4EA /* WingmanScreen.swift */; };
+		E219B2F76353331DA9E02D69 /* WakeMac.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB79AE69241D8A9F213C5EC5 /* WakeMac.swift */; };
+		E63DBBD2029EDDB2CFEF74D3 /* AwayRelay.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1086FF23A40CCA28DFD948B /* AwayRelay.swift */; };
+		F250CDBD8C29A224641792A1 /* LinkCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C34B2F911CF6B28C1DCAB8E /* LinkCore.swift */; };
+		F3971DB6ECDF4B7B53825700 /* HealthSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE63B0255ADD4C21B4A941E3 /* HealthSync.swift */; };
+		F6828EC937D7CCA0A90F650A /* MotionPad.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFB748094D70905FEFF2DF71 /* MotionPad.swift */; };
+		F9F4817E8F92E684059E228B /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F07D9FB92DDF450F7841074 /* ShareViewController.swift */; };
+		FDCF7E6950945F5B0E2BB0B4 /* FlickScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06FABC81EAF5608BC493A373 /* FlickScreen.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5A3EF722437A398C1DFC36F9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7A77793AE0758200B201C21E;
+			remoteInfo = JoeyWidgets;
+		};
+		A236D5E1AD0DEF72E715DABB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A6714E4D9A763A795CF84AD4;
+			remoteInfo = FlickShare;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		8047316507EDA50338E946CA /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				89B0F54B74043CC764E4D09E /* FlickShare.appex in Embed Foundation Extensions */,
+				178435F346279A40C3D6C876 /* JoeyWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		E8E56E964E71F6AAB440787E /* JoeyChatGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JoeyChatGrid.swift; sourceTree = "<group>"; };
+		C0043D188B691DBDF337B3AC /* PhoneEditors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneEditors.swift; sourceTree = "<group>"; };
+		216A1ED7EF6771749751B8EA /* JournalScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalScreen.swift; sourceTree = "<group>"; };
+		E41364B9063D81EBE3E92E7B /* MacTimers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacTimers.swift; sourceTree = "<group>"; };
+		F1A59E360C45A8EAE752417B /* AllScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllScreens.swift; sourceTree = "<group>"; };
+		AD225C98ACB2E254C1AC1F92 /* PhoneAccount.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneAccount.swift; sourceTree = "<group>"; };
+		1EDFD2D763CD72C6FB29C5E4 /* PhoneStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneStore.swift; sourceTree = "<group>"; };
+		C0566C2D769DE3F8A2F1D838 /* PhoneWorld.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneWorld.swift; sourceTree = "<group>"; };
+		59FF8A58030F51EA60E07CC7 /* PhoneBrain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneBrain.swift; sourceTree = "<group>"; };
+		64318E032FEC5AE9619A2AF5 /* MissionControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissionControl.swift; sourceTree = "<group>"; };
+		0461EB6DE97673E5AAC91E41 /* PhoneJoeyScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneJoeyScreen.swift; sourceTree = "<group>"; };
+		B73F02589C207765DA9B4EE6 /* PhoneSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneSettings.swift; sourceTree = "<group>"; };
+		B9865D01402D68C83D775C1D /* PhoneGoogleScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneGoogleScreens.swift; sourceTree = "<group>"; };
+		950CEC412DECB9665F709929 /* SyncMerge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncMerge.swift; sourceTree = "<group>"; };
+		6D46B9CD0ED26DAB4505BED6 /* GoogleCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleCore.swift; sourceTree = "<group>"; };
+		20E5E471F43772FB09F16DD9 /* JoeyShared.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JoeyShared.swift; sourceTree = "<group>"; };
+		F482C1879699D46B4D1AA3DD /* JoeyWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JoeyWidgets.swift; sourceTree = "<group>"; };
+		C6AED391522926F22A2F012F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		23583AAD684356B958DAA635 /* JoeyWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = JoeyWidgets.entitlements; sourceTree = "<group>"; };
+		27855FC0491E2ABC18239016 /* JoeyWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = JoeyWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		06FABC81EAF5608BC493A373 /* FlickScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlickScreen.swift; sourceTree = "<group>"; };
+		0C34B2F911CF6B28C1DCAB8E /* LinkCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkCore.swift; sourceTree = "<group>"; };
+		0D9B0A89EC793FA75E3479A5 /* MusicScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicScreen.swift; sourceTree = "<group>"; };
+		1DE9535F4F20DD774C7A9932 /* SharedPairing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedPairing.swift; sourceTree = "<group>"; };
+		1FA11C83150169FD519FC4EA /* WingmanScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WingmanScreen.swift; sourceTree = "<group>"; };
+		1FA2DB19EDB5530DBBC13981 /* MacScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacScreen.swift; sourceTree = "<group>"; };
+		2029A639DD8022543C17416B /* Life Dashboard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Life Dashboard.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2D341BF3313874F9C83D6968 /* LinkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkClient.swift; sourceTree = "<group>"; };
+		2E77F6074B2457F9D4F24655 /* PhoneJoey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneJoey.swift; sourceTree = "<group>"; };
+		2FED9591AE3348F43E12F0F7 /* CameraScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraScreen.swift; sourceTree = "<group>"; };
+		6BBF9FB25DC46C90874A3EEE /* WorkComputerScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkComputerScreen.swift; sourceTree = "<group>"; };
+		39674D117FDCDB391F6BFA7B /* TodayScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayScreen.swift; sourceTree = "<group>"; };
+		3B09D397E72EDA570B23E4F7 /* FlickShare.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FlickShare.entitlements; sourceTree = "<group>"; };
+		4DF62CCD637675BE6DEA2A97 /* Look.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Look.swift; sourceTree = "<group>"; };
+		505198E9BDD00354E547CEB9 /* PhoneLocator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneLocator.swift; sourceTree = "<group>"; };
+		5B85FC1CED57F30FC7B4F959 /* TranslateScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslateScreen.swift; sourceTree = "<group>"; };
+		62D8142CD84FACD16FD611A8 /* LinkSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkSession.swift; sourceTree = "<group>"; };
+		63F5ECD8180D2DB1AB92A085 /* RemoteScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteScreen.swift; sourceTree = "<group>"; };
+		6F9973165E2B0FD4A3AAC566 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7625B5B2FEA398F8912F62D8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		76B21D47E8E990C1A093433F /* Feed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feed.swift; sourceTree = "<group>"; };
+		79BCA47C789AB21763094884 /* RoomsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomsScreen.swift; sourceTree = "<group>"; };
+		7A31711AA814E0967D37770B /* RoomReporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomReporter.swift; sourceTree = "<group>"; };
+		8794BFBD47EEE0BE29EDBC4E /* GoogleHomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleHomeScreen.swift; sourceTree = "<group>"; };
+		879A88E65EE210652933C1F7 /* MyPages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPages.swift; sourceTree = "<group>"; };
+		8BE4211C5419FFB2539C1A4B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8D3F61A20B7C4E95A2D1C6F3 /* CameraSound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraSound.swift; sourceTree = "<group>"; };
+		8EB0F58926D479CB33E6804B /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		9F07D9FB92DDF450F7841074 /* ShareViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareViewController.swift; sourceTree = "<group>"; };
+		AE507B4242E877C65708550C /* Voice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Voice.swift; sourceTree = "<group>"; };
+		BF213FCB701BD43427A385D6 /* WeatherScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherScreen.swift; sourceTree = "<group>"; };
+		C084817DED95AA4FE5898B33 /* LifeDashboardPhoneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeDashboardPhoneApp.swift; sourceTree = "<group>"; };
+		D1086FF23A40CCA28DFD948B /* AwayRelay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AwayRelay.swift; sourceTree = "<group>"; };
+		D54722D1D2AAD7BEBB7C5E7E /* HubScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HubScreens.swift; sourceTree = "<group>"; };
+		D6E1CAD714330505B694E8A4 /* MoreScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreScreen.swift; sourceTree = "<group>"; };
+		E41B7C9D2A60F35B8C1D4E77 /* CameraAlerts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraAlerts.swift; sourceTree = "<group>"; };
+		E764AD4A48F584F2EF68EEC9 /* PairingScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairingScreen.swift; sourceTree = "<group>"; };
+		E775C6EA40730BEB80C0CBF9 /* AssistantScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssistantScreen.swift; sourceTree = "<group>"; };
+		ED5B6FC792556ADA79AE61A3 /* ParcelsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParcelsScreen.swift; sourceTree = "<group>"; };
+		EF9D5BB8AF919A56C381BECF /* LinkExtras.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkExtras.swift; sourceTree = "<group>"; };
+		EFB748094D70905FEFF2DF71 /* MotionPad.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionPad.swift; sourceTree = "<group>"; };
+		FB6700A80B7BFE386B059317 /* FlickShare.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FlickShare.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		FB79AE69241D8A9F213C5EC5 /* WakeMac.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WakeMac.swift; sourceTree = "<group>"; };
+		FE63B0255ADD4C21B4A941E3 /* HealthSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthSync.swift; sourceTree = "<group>"; };
+		FE6984CFCF9CCB4877B2BB9A /* TrackpadScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackpadScreen.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D64BC87A6B08534CA995733D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		424153ED3CD079DB4DB459AF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB8D2ED2C76BB55418B7D588 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1DA8F371252C0C29C966CE9D /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				0C34B2F911CF6B28C1DCAB8E /* LinkCore.swift */,
+				EF9D5BB8AF919A56C381BECF /* LinkExtras.swift */,
+				62D8142CD84FACD16FD611A8 /* LinkSession.swift */,
+				1DE9535F4F20DD774C7A9932 /* SharedPairing.swift */,
+				950CEC412DECB9665F709929 /* SyncMerge.swift */,
+				6D46B9CD0ED26DAB4505BED6 /* GoogleCore.swift */,
+				20E5E471F43772FB09F16DD9 /* JoeyShared.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		518DA81DB9B99529C0C0AEBE = {
+			isa = PBXGroup;
+			children = (
+				D045A8B3FA35BD8DAC2A01BC /* LifeDashboardPhone */,
+				FAEA59D98AB929DE6D4C68BA /* FlickShare */,
+				BAECB520EAEC15264B2CBFF2 /* JoeyWidgets */,
+				547D009064F7C3F13BEF3460 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		547D009064F7C3F13BEF3460 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2029A639DD8022543C17416B /* Life Dashboard.app */,
+				FB6700A80B7BFE386B059317 /* FlickShare.appex */,
+				27855FC0491E2ABC18239016 /* JoeyWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D045A8B3FA35BD8DAC2A01BC /* LifeDashboardPhone */ = {
+			isa = PBXGroup;
+			children = (
+				1DA8F371252C0C29C966CE9D /* Shared */,
+				E775C6EA40730BEB80C0CBF9 /* AssistantScreen.swift */,
+				76B21D47E8E990C1A093433F /* Feed.swift */,
+				FE63B0255ADD4C21B4A941E3 /* HealthSync.swift */,
+				7A31711AA814E0967D37770B /* RoomReporter.swift */,
+				505198E9BDD00354E547CEB9 /* PhoneLocator.swift */,
+				C084817DED95AA4FE5898B33 /* LifeDashboardPhoneApp.swift */,
+				2D341BF3313874F9C83D6968 /* LinkClient.swift */,
+				D1086FF23A40CCA28DFD948B /* AwayRelay.swift */,
+				1FA2DB19EDB5530DBBC13981 /* MacScreen.swift */,
+				D54722D1D2AAD7BEBB7C5E7E /* HubScreens.swift */,
+				79BCA47C789AB21763094884 /* RoomsScreen.swift */,
+				06FABC81EAF5608BC493A373 /* FlickScreen.swift */,
+				FB79AE69241D8A9F213C5EC5 /* WakeMac.swift */,
+				1FA11C83150169FD519FC4EA /* WingmanScreen.swift */,
+				879A88E65EE210652933C1F7 /* MyPages.swift */,
+				4DF62CCD637675BE6DEA2A97 /* Look.swift */,
+				BF213FCB701BD43427A385D6 /* WeatherScreen.swift */,
+				ED5B6FC792556ADA79AE61A3 /* ParcelsScreen.swift */,
+				5B85FC1CED57F30FC7B4F959 /* TranslateScreen.swift */,
+				FE6984CFCF9CCB4877B2BB9A /* TrackpadScreen.swift */,
+				EFB748094D70905FEFF2DF71 /* MotionPad.swift */,
+				D6E1CAD714330505B694E8A4 /* MoreScreen.swift */,
+				0D9B0A89EC793FA75E3479A5 /* MusicScreen.swift */,
+				E764AD4A48F584F2EF68EEC9 /* PairingScreen.swift */,
+				63F5ECD8180D2DB1AB92A085 /* RemoteScreen.swift */,
+				2FED9591AE3348F43E12F0F7 /* CameraScreen.swift */,
+				6BBF9FB25DC46C90874A3EEE /* WorkComputerScreen.swift */,
+				8D3F61A20B7C4E95A2D1C6F3 /* CameraSound.swift */,
+				E41B7C9D2A60F35B8C1D4E77 /* CameraAlerts.swift */,
+				8EB0F58926D479CB33E6804B /* Theme.swift */,
+				8794BFBD47EEE0BE29EDBC4E /* GoogleHomeScreen.swift */,
+				2E77F6074B2457F9D4F24655 /* PhoneJoey.swift */,
+				E8E56E964E71F6AAB440787E /* JoeyChatGrid.swift */,
+				C0043D188B691DBDF337B3AC /* PhoneEditors.swift */,
+				216A1ED7EF6771749751B8EA /* JournalScreen.swift */,
+				E41364B9063D81EBE3E92E7B /* MacTimers.swift */,
+				F1A59E360C45A8EAE752417B /* AllScreens.swift */,
+				AD225C98ACB2E254C1AC1F92 /* PhoneAccount.swift */,
+				1EDFD2D763CD72C6FB29C5E4 /* PhoneStore.swift */,
+				C0566C2D769DE3F8A2F1D838 /* PhoneWorld.swift */,
+				59FF8A58030F51EA60E07CC7 /* PhoneBrain.swift */,
+				64318E032FEC5AE9619A2AF5 /* MissionControl.swift */,
+				0461EB6DE97673E5AAC91E41 /* PhoneJoeyScreen.swift */,
+				B73F02589C207765DA9B4EE6 /* PhoneSettings.swift */,
+				B9865D01402D68C83D775C1D /* PhoneGoogleScreens.swift */,
+				39674D117FDCDB391F6BFA7B /* TodayScreen.swift */,
+				AE507B4242E877C65708550C /* Voice.swift */,
+				6F9973165E2B0FD4A3AAC566 /* Assets.xcassets */,
+				7625B5B2FEA398F8912F62D8 /* Info.plist */,
+			);
+			path = LifeDashboardPhone;
+			sourceTree = "<group>";
+		};
+		FAEA59D98AB929DE6D4C68BA /* FlickShare */ = {
+			isa = PBXGroup;
+			children = (
+				9F07D9FB92DDF450F7841074 /* ShareViewController.swift */,
+				8BE4211C5419FFB2539C1A4B /* Info.plist */,
+				3B09D397E72EDA570B23E4F7 /* FlickShare.entitlements */,
+			);
+			path = FlickShare;
+			sourceTree = "<group>";
+		};
+		BAECB520EAEC15264B2CBFF2 /* JoeyWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				F482C1879699D46B4D1AA3DD /* JoeyWidgets.swift */,
+				C6AED391522926F22A2F012F /* Info.plist */,
+				23583AAD684356B958DAA635 /* JoeyWidgets.entitlements */,
+			);
+			path = JoeyWidgets;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* LifeDashboardPhone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 354589B28580510B6EC24620 /* Build configuration list for PBXNativeTarget "LifeDashboardPhone" */;
+			buildPhases = (
+				7A70D71C385290AF96BF1031 /* Sources */,
+				424153ED3CD079DB4DB459AF /* Frameworks */,
+				285BB1C1430063331E9F5DD0 /* Resources */,
+				8047316507EDA50338E946CA /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				89EA25CA78199EE500D234E6 /* PBXTargetDependency */,
+				D403E8E127F3FCE9251DF2A6 /* PBXTargetDependency */,
+			);
+			name = LifeDashboardPhone;
+			productName = LifeDashboardPhone;
+			productReference = 2029A639DD8022543C17416B /* Life Dashboard.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A6714E4D9A763A795CF84AD4 /* FlickShare */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AE0D01F20C778A8190B76AD8 /* Build configuration list for PBXNativeTarget "FlickShare" */;
+			buildPhases = (
+				E58FDA9465E501D114DA1F63 /* Sources */,
+				CB8D2ED2C76BB55418B7D588 /* Frameworks */,
+				09834A8528C1CE37C2C87A29 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FlickShare;
+			productName = FlickShare;
+			productReference = FB6700A80B7BFE386B059317 /* FlickShare.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		7A77793AE0758200B201C21E /* JoeyWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F8D9D0746FC80ADFCF10AC74 /* Build configuration list for PBXNativeTarget "JoeyWidgets" */;
+			buildPhases = (
+				E3D70CF4221520655ABE92F3 /* Sources */,
+				D64BC87A6B08534CA995733D /* Frameworks */,
+				7DB0796BAE7FDB987AB5F5D6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JoeyWidgets;
+			productName = JoeyWidgets;
+			productReference = 27855FC0491E2ABC18239016 /* JoeyWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					42AEFBAE01D2DFD981F7DA7D = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					A6714E4D9A763A795CF84AD4 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					7A77793AE0758200B201C21E = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = 1F4E3D13C2320EDA50221924 /* Build configuration list for PBXProject "LifeDashboardPhone" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 518DA81DB9B99529C0C0AEBE;
+			productRefGroup = 547D009064F7C3F13BEF3460 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D /* LifeDashboardPhone */,
+				A6714E4D9A763A795CF84AD4 /* FlickShare */,
+				7A77793AE0758200B201C21E /* JoeyWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		09834A8528C1CE37C2C87A29 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		285BB1C1430063331E9F5DD0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB249DB9D0FF833647E29581 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DB0796BAE7FDB987AB5F5D6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7A70D71C385290AF96BF1031 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				117026C891D89E19C2C89CD4 /* JoeyChatGrid.swift in Sources */,
+				098566FD17C8CDAEBDFC28C7 /* PhoneEditors.swift in Sources */,
+				A5013FF96EF8A80F82C05EB7 /* JournalScreen.swift in Sources */,
+				2066F5916452A68370532587 /* MacTimers.swift in Sources */,
+				9AA589EED178D67B8EAAAE74 /* AllScreens.swift in Sources */,
+				655AE4FCBE0DB4365C1CC51A /* PhoneAccount.swift in Sources */,
+				52097A93E4BF4DFAEA7FEAEC /* PhoneStore.swift in Sources */,
+				2A2EA27ED79E11477CCF4DB5 /* PhoneWorld.swift in Sources */,
+				B0CC504681159067932151B6 /* PhoneBrain.swift in Sources */,
+				3FDAE6CCBDD59AF13F5B08E2 /* MissionControl.swift in Sources */,
+				1C83BD531A008940066F6A6B /* PhoneJoeyScreen.swift in Sources */,
+				6DBC3DA0C243C21604611AC0 /* PhoneSettings.swift in Sources */,
+				D0118445FCA2772B9BC6C627 /* PhoneGoogleScreens.swift in Sources */,
+				D861FF05FC8253C73368778A /* SyncMerge.swift in Sources */,
+				7F6F97E18F175C503C8388D9 /* GoogleCore.swift in Sources */,
+				4C7C9E6555100A4BCDC94A67 /* JoeyShared.swift in Sources */,
+				7A3BD10E38D5A288DB27F6E5 /* AssistantScreen.swift in Sources */,
+				832427EFF894464CF15ACAA4 /* Feed.swift in Sources */,
+				F3971DB6ECDF4B7B53825700 /* HealthSync.swift in Sources */,
+				C137610E49C6A9F3FF669E71 /* RoomReporter.swift in Sources */,
+				093E9AA5E1F67D5E40530CD9 /* PhoneLocator.swift in Sources */,
+				4AB79E2EE6723E20367FBE0F /* LifeDashboardPhoneApp.swift in Sources */,
+				6465C92906FD29C58CEC6A3C /* LinkClient.swift in Sources */,
+				E63DBBD2029EDDB2CFEF74D3 /* AwayRelay.swift in Sources */,
+				3920F49C870D6F60D1CD14E9 /* MacScreen.swift in Sources */,
+				0A12CBDA0A3B82ECAD409863 /* HubScreens.swift in Sources */,
+				DEEBA1EA00F12E08C0ACC5E0 /* RoomsScreen.swift in Sources */,
+				FDCF7E6950945F5B0E2BB0B4 /* FlickScreen.swift in Sources */,
+				E219B2F76353331DA9E02D69 /* WakeMac.swift in Sources */,
+				E13B13109A66B95280A7056C /* WingmanScreen.swift in Sources */,
+				0B82A5F8B2D12EC20374D4A2 /* MyPages.swift in Sources */,
+				811BBBB0D60C8BEE8EF470FD /* Look.swift in Sources */,
+				13BD18E73786A95850FA8E18 /* WeatherScreen.swift in Sources */,
+				58F67B0E38F295E845F3169F /* ParcelsScreen.swift in Sources */,
+				A08D2BE5700EDBC52EEEC760 /* TranslateScreen.swift in Sources */,
+				C2417F6EA1B29E294A090514 /* TrackpadScreen.swift in Sources */,
+				F6828EC937D7CCA0A90F650A /* MotionPad.swift in Sources */,
+				3771C1712CD7644A1F22F64A /* MoreScreen.swift in Sources */,
+				BEF9B877300A13924A3E0793 /* MusicScreen.swift in Sources */,
+				AAB0B62DD314F1E15394D054 /* PairingScreen.swift in Sources */,
+				3AD3C70FA246F17928C2ECDB /* RemoteScreen.swift in Sources */,
+				7410169FB6DE70C2D2902E74 /* CameraScreen.swift in Sources */,
+				CCC6EB8EFF5438F8E3338C10 /* WorkComputerScreen.swift in Sources */,
+				5A92E0C47B1D3F86E2A4C910 /* CameraSound.swift in Sources */,
+				93C5A1F08E2B6D47A1C3E5B9 /* CameraAlerts.swift in Sources */,
+				838086257F85A3779D3875E5 /* Theme.swift in Sources */,
+				1ED2B415497FE9C3EF41B886 /* GoogleHomeScreen.swift in Sources */,
+				D9C49B752CC5F8877C173AAA /* PhoneJoey.swift in Sources */,
+				7DC7CCF976379ECBDEA36C90 /* TodayScreen.swift in Sources */,
+				18CED69EE20FA9251204F7A9 /* Voice.swift in Sources */,
+				F250CDBD8C29A224641792A1 /* LinkCore.swift in Sources */,
+				192A16101480073CDC431ABD /* LinkExtras.swift in Sources */,
+				7672D5C451AACD328FFE121F /* LinkSession.swift in Sources */,
+				48AFB67C878BDD05C846B04D /* SharedPairing.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E58FDA9465E501D114DA1F63 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F9F4817E8F92E684059E228B /* ShareViewController.swift in Sources */,
+				364C67D2AB5D151FEE708727 /* LinkCore.swift in Sources */,
+				8C05AC8BA1388CE203691655 /* LinkExtras.swift in Sources */,
+				12345072271A262E0B596589 /* LinkSession.swift in Sources */,
+				9B27FDEC494E129D5C8D5EF9 /* SharedPairing.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E3D70CF4221520655ABE92F3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D31F0734E49638944887E800 /* JoeyWidgets.swift in Sources */,
+				72009449C512FE8E3664187C /* JoeyShared.swift in Sources */,
+				7771BC3B7AD32A4E8E03DD68 /* GoogleCore.swift in Sources */,
+				CF8E853A0E11A9404E165021 /* SharedPairing.swift in Sources */,
+				039E56D0B351F6BB6EB7268E /* LinkSession.swift in Sources */,
+				037CFFDB4A8701B3F554A868 /* LinkCore.swift in Sources */,
+				E9A19E8156E795C3306865E1 /* LinkExtras.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		89EA25CA78199EE500D234E6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A6714E4D9A763A795CF84AD4 /* FlickShare */;
+			targetProxy = A236D5E1AD0DEF72E715DABB /* PBXContainerItemProxy */;
+		};
+		D403E8E127F3FCE9251DF2A6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7A77793AE0758200B201C21E /* JoeyWidgets */;
+			targetProxy = 5A3EF722437A398C1DFC36F9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3DDF142C91E4BE3A6BA5A69E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LifeDashboardPhone/LifeDashboardPhone.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LifeDashboardPhone/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Life Dashboard";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera is used once, to scan the pairing code shown on your Mac.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Life Dashboard reads your step count and sleep and sends them to your Mac, so your dashboard fills them in for you.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Life Dashboard never writes to Health.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Life Dashboard talks to the Life Dashboard app on your Mac over your Wi-Fi.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "The microphone is on only while you hold the button to talk to Joey, or hold Talk on the Security camera screen to speak through your Mac.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Photos and videos you accept from your Mac in Flick are saved to your library.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "What you say to Joey is turned into text so it can be sent to your Mac.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.LifeDashboardPhone;
+				PRODUCT_MODULE_NAME = LifeDashboardPhone;
+				PRODUCT_NAME = "Life Dashboard";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4A43692AD8BCEEB8B727C85B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4D8F6610AF6606489ED8DFBC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LifeDashboardPhone/LifeDashboardPhone.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LifeDashboardPhone/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Life Dashboard";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera is used once, to scan the pairing code shown on your Mac.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Life Dashboard reads your step count and sleep and sends them to your Mac, so your dashboard fills them in for you.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Life Dashboard never writes to Health.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Life Dashboard talks to the Life Dashboard app on your Mac over your Wi-Fi.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "The microphone is on only while you hold the button to talk to Joey, or hold Talk on the Security camera screen to speak through your Mac.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Photos and videos you accept from your Mac in Flick are saved to your library.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "What you say to Joey is turned into text so it can be sent to your Mac.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.LifeDashboardPhone;
+				PRODUCT_MODULE_NAME = LifeDashboardPhone;
+				PRODUCT_NAME = "Life Dashboard";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		90041FCA2EC953C4995DD6F6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = FlickShare/FlickShare.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FlickShare/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Flick;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Flick sends what you share straight to Life Dashboard on your Mac over your Wi-Fi.";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.LifeDashboardPhone.FlickShare;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		ADA4ECEDFE2E0FC52892B8A4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = FlickShare/FlickShare.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FlickShare/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Flick;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Flick sends what you share straight to Life Dashboard on your Mac over your Wi-Fi.";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.LifeDashboardPhone.FlickShare;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C28449456A5A705A7479770B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F79B071970AAE9847ECF6B24 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = JoeyWidgets/JoeyWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = JoeyWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Joey;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.LifeDashboardPhone.JoeyWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AC96725D0F9D98DA56794325 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = JoeyWidgets/JoeyWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = JoeyWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Joey;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.LifeDashboardPhone.JoeyWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1F4E3D13C2320EDA50221924 /* Build configuration list for PBXProject "LifeDashboardPhone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A43692AD8BCEEB8B727C85B /* Debug */,
+				C28449456A5A705A7479770B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		354589B28580510B6EC24620 /* Build configuration list for PBXNativeTarget "LifeDashboardPhone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D8F6610AF6606489ED8DFBC /* Debug */,
+				3DDF142C91E4BE3A6BA5A69E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AE0D01F20C778A8190B76AD8 /* Build configuration list for PBXNativeTarget "FlickShare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ADA4ECEDFE2E0FC52892B8A4 /* Debug */,
+				90041FCA2EC953C4995DD6F6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F8D9D0746FC80ADFCF10AC74 /* Build configuration list for PBXNativeTarget "JoeyWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F79B071970AAE9847ECF6B24 /* Debug */,
+				AC96725D0F9D98DA56794325 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}

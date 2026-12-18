@@ -1,0 +1,132 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "Name": "Hey Joey",
+  "Version": "1.9.0",
+  "Author": "Joey Summers",
+  "Description": "Press to talk to Joey in Life Dashboard (like saying \"Hey Joey\"). Press while he's talking to stop him. The key shows what he's doing: ready, listening, thinking, talking, off or away. A Goodnight key does the same as \"Hey Joey, goodnight\": tomorrow on screen, then the bedtime countdown. A Leave key locks the Mac straight away, like Leave in the menu bar; hold it to leave in a few minutes. An Away key lights up while you're out: locked and the camera watching, or red if someone was seen. It never unlocks. A Greeting key lights up for 30 minutes after Joey says hello when you tap in: press it to hear the whole greeting again. An orange dot on it means someone was seen while you were out: hold it to check the photos. The Hey Joey key gets the same orange dot while photos from the camera are still waiting for a \"Me\" or \"Not me\" after you tap in. A Usual timer key lights up with the saved timer you usually start around now (“Pasta 12m”): press to start it, hold it for “Not today”. While a timer runs it shows the time left.",
+  "Icon": "images/plugin",
+  "URL": "https://www.joeysbarmitzvah.com/life-dashboard/",
+  "CodePath": "plugin/index.html",
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "6.0"
+  },
+  "OS": [
+    {
+      "Platform": "mac",
+      "MinimumVersion": "10.15"
+    }
+  ],
+  "Category": "Life Dashboard",
+  "CategoryIcon": "images/category",
+  "Actions": [
+    {
+      "Icon": "images/action",
+      "Name": "Hey Joey",
+      "UUID": "com.joey.heyjoey.talk",
+      "Tooltip": "Talk to Joey (press again to stop him). An orange dot means photos from the camera are waiting to be checked",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/key",
+          "Title": "Hey Joey",
+          "TitleAlignment": "bottom",
+          "FontSize": "10",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Icon": "images/goodnight-action",
+      "Name": "Goodnight",
+      "UUID": "com.joey.heyjoey.goodnight",
+      "Tooltip": "Same as \"Hey Joey, goodnight\": tomorrow on screen, then tonight's bedtime countdown (lit when it would do something)",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/goodnight-dim",
+          "Title": "Goodnight",
+          "TitleAlignment": "bottom",
+          "FontSize": "10",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Icon": "images/leave-action",
+      "Name": "Leave",
+      "UUID": "com.joey.heyjoey.leave",
+      "Tooltip": "Lock the Mac now, like Leave in the menu bar. Hold it to leave in a few minutes (hold again to stay)",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/leave-dim",
+          "Title": "",
+          "TitleAlignment": "bottom",
+          "FontSize": "12",
+          "ShowTitle": true
+        }
+      ]
+    },
+    {
+      "Icon": "images/away-action",
+      "Name": "Away",
+      "UUID": "com.joey.heyjoey.away",
+      "Tooltip": "Lights up while you're Away: blue when the Mac is locked and the camera watching, red if someone was seen, grey at home. Only shows; never unlocks",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/away-dim",
+          "Title": "",
+          "TitleAlignment": "bottom",
+          "FontSize": "12",
+          "ShowTitle": true
+        }
+      ]
+    },
+    {
+      "Icon": "images/greeting-action",
+      "Name": "Greeting",
+      "UUID": "com.joey.heyjoey.greeting",
+      "Tooltip": "Hear Joey's greeting again: lit for 30 minutes after he says hello when you tap in (press again to stop him). An orange dot means someone was seen while you were out: hold it to open Visitor history on Not checked",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/greeting-dim",
+          "Title": "",
+          "TitleAlignment": "bottom",
+          "FontSize": "12",
+          "ShowTitle": true
+        }
+      ]
+    },
+    {
+      "Icon": "images/timer-action",
+      "Name": "Usual timer",
+      "UUID": "com.joey.heyjoey.timer",
+      "Tooltip": "Starts the saved timer you usually start around now (lit in orange with its name and length). Hold it for \"Not today\". Shows a running timer's time left; blank when nothing is usual",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/timer-dim",
+          "Title": "",
+          "TitleAlignment": "bottom",
+          "FontSize": "12",
+          "ShowTitle": true
+        }
+      ]
+    }
+  ]
+}

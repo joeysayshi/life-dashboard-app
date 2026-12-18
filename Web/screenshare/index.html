@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>Mac</title>
+<!--
+  Using Joey's Mac from another computer (Life Dashboard, 12 Dec 2026).
+  This page holds no secrets. It needs the Mac's password (Joey chose password-only on 12 Dec).
+  Two small connect messages pass through Life Dashboard's connect function (ld-screen); after
+  that the screen video and the keyboard and mouse go straight between this browser and the Mac
+  over WebRTC (encrypted). The password is only sent over that encrypted link, straight to the
+  Mac, which checks it. Five wrong in an hour and the Mac refuses every browser for an hour.
+-->
+<style>
+  :root { --ink:#e8f6ff; --dim:#86a3b8; --cyan:#40dcff; --bg:#03060a; --panel:#08141f; --red:#ff5c5c; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--ink);
+    font: 15px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; overflow:hidden; }
+  #login { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; }
+  .card { width:min(420px, 92vw); padding:28px; border-radius:10px; background:var(--panel);
+    border:1px solid rgba(64,220,255,.28); box-shadow:0 0 60px rgba(64,220,255,.08); }
+  h1 { margin:0 0 4px; font-weight:300; font-size:26px; letter-spacing:.02em; }
+  .sub { color:var(--dim); margin:0 0 22px; font-size:13px; }
+  label { display:block; font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--cyan); margin:14px 0 6px; }
+  input { width:100%; padding:11px 12px; border-radius:6px; border:1px solid rgba(64,220,255,.3);
+    background:#02080d; color:var(--ink); font-size:17px; outline:none; }
+  input:focus { border-color:var(--cyan); }
+  button { cursor:pointer; border:1px solid rgba(64,220,255,.55); background:transparent; color:var(--cyan);
+    padding:10px 14px; border-radius:6px; font-size:14px; }
+  button.primary { width:100%; margin-top:20px; background:rgba(64,220,255,.12); font-size:16px; }
+  button:disabled { opacity:.45; cursor:default; }
+  .msg { min-height:20px; margin-top:12px; font-size:13px; color:var(--dim); overflow-wrap:anywhere; }
+  .msg.bad { color:var(--red); }
+  .row { display:flex; gap:10px; align-items:center; margin-top:14px; color:var(--dim); font-size:13px; }
+  .row input { width:auto; }
+  #stage { position:absolute; inset:0; display:none; background:#000; cursor:default; }
+  #stage.on { display:block; }
+  video { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; background:#000; outline:none; }
+  #bar { position:absolute; top:0; left:50%; transform:translate(-50%, -100%); transition:transform .18s ease;
+    display:flex; gap:8px; align-items:center; padding:8px 10px; border-radius:0 0 10px 10px;
+    background:rgba(3,10,16,.9); border:1px solid rgba(64,220,255,.3); border-top:none; z-index:5; font-size:12px; }
+  #bar.show { transform:translate(-50%, 0); }
+  #bar button { padding:5px 10px; font-size:12px; }
+  #bar .stat { color:var(--dim); min-width:120px; text-align:center; font-variant-numeric: tabular-nums; }
+  #hotzone { position:absolute; top:0; left:25%; right:25%; height:6px; z-index:4; }
+  #notice { position:absolute; left:50%; bottom:22px; transform:translateX(-50%); padding:8px 14px; border-radius:8px;
+    background:rgba(3,10,16,.9); border:1px solid rgba(64,220,255,.3); font-size:13px; display:none; z-index:6; }
+</style>
+</head>
+<body>
+<div id="login">
+  <div class="card">
+    <h1>Joey's Mac</h1>
+    <p class="sub">Type your Mac password to use it full screen with this keyboard and mouse.</p>
+    <form id="form" autocomplete="off">
+      <label for="password">Mac password</label>
+      <input id="password" type="password" autocomplete="off" autofocus required>
+      <div class="row"><input type="checkbox" id="ctrlcmd"><span>Ctrl key works as ⌘ (for Windows keyboards)</span></div>
+      <button class="primary" id="go" type="submit">Connect</button>
+    </form>
+    <div class="msg" id="msg"></div>
+  </div>
+</div>
+
+<div id="stage">
+  <div id="hotzone"></div>
+  <div id="bar">
+    <button id="fs">Full screen</button>
+    <button id="quality">Sharp</button>
+    <button id="keys">⌘ = Ctrl: off</button>
+    <span class="stat" id="stat">…</span>
+    <button id="bye" style="border-color:rgba(255,92,92,.6);color:var(--red)">Disconnect</button>
+  </div>
+  <video id="video" autoplay playsinline muted tabindex="0"></video>
+  <div id="notice"></div>
+</div>
+
+<script>
+"use strict";
+const CONNECT = "https://lncakveiajvhtvgweiaq.supabase.co/functions/v1/ld-screen";
+const $ = (id) => document.getElementById(id);
+const isMacHere = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
+$("ctrlcmd").checked = !isMacHere;
+
+let pc = null, channel = null, session = "", ctrlIsCmd = !isMacHere, authed = false;
+let lastMove = 0, pendingMove = null, statsTimer = null, giveUp = null, macRoutes = "", myRoutes = "";
+
+// "2 local, 1 public" style summary of the routes in an offer or answer.
+function kinds(sdp) {
+  const count = { host: 0, srflx: 0, relay: 0 };
+  (sdp || "").split("\n").forEach((line) => {
+    const m = line.match(/^a=candidate:.* typ (host|srflx|prflx|relay)/);
+    if (m) count[m[1] === "prflx" ? "srflx" : m[1]]++;
+  });
+  const parts = [];
+  if (count.host) parts.push(count.host + " local");
+  if (count.srflx) parts.push(count.srflx + " public");
+  if (count.relay) parts.push(count.relay + " relay");
+  return parts.join(", ") || "none";
+}
+
+// Why it didn't connect, in words, with the details that help fix it.
+function diagnosis() {
+  const ice = pc ? pc.iceConnectionState : "closed";
+  const open = channel && channel.readyState === "open";
+  let why;
+  if (open) why = "Your Mac connected but didn't answer the password check. Make sure Life Dashboard is up to date and try again.";
+  else if (macRoutes === "none") why = "Your Mac didn't offer any network route. Restart Life Dashboard on the Mac and try again.";
+  else if (ice === "failed" || ice === "checking" || ice === "new") why = "Your Mac answered, but no direct route between the two computers worked. This network probably blocks it (common on work networks).";
+  else why = "Your Mac didn't finish connecting.";
+  return why + " [Mac routes: " + macRoutes + "; this browser: " + myRoutes + "; state: " + ice + (open ? ", link open" : "") + "]";
+}
+
+function say(text, bad) { const m = $("msg"); m.textContent = text || ""; m.className = "msg" + (bad ? " bad" : ""); }
+function notice(text, ms = 2500) {
+  const n = $("notice"); n.textContent = text; n.style.display = "block";
+  clearTimeout(notice.t); notice.t = setTimeout(() => (n.style.display = "none"), ms);
+}
+
+// ---- A random id for this attempt, so the connect function can pair the browser and the Mac.
+function newSession() {
+  return [...crypto.getRandomValues(new Uint8Array(32))].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+async function post(body, wait = true) {
+  const res = await fetch(CONNECT, { method: "POST", headers: { "content-type": "application/json" },
+    body: JSON.stringify({ action: "send", code_hash: session, body: JSON.stringify(body), wait }) });
+  const json = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(json.error || "Couldn't reach the Mac.");
+  return json.body ? JSON.parse(json.body) : null;
+}
+
+// ---- Connecting.
+$("form").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const password = $("password").value;
+  if (!password) return say("Type your Mac password.", true);
+  ctrlIsCmd = $("ctrlcmd").checked;
+  $("go").disabled = true;
+  try {
+    say("Finding your Mac…");
+    session = newSession();
+    // If the Mac isn't listening yet (asleep, restarting, or just woke), keep trying for 10 minutes.
+    let offer = null;
+    const waitUntil = Date.now() + 10 * 60_000;
+    for (let tries = 1; ; tries++) {
+      try {
+        offer = await post({ type: "hello", width: screen.width * devicePixelRatio, height: screen.height * devicePixelRatio });
+        break;
+      } catch (err) {
+        const notListening = /isn't listening/.test(err.message || "");
+        if (!notListening || Date.now() > waitUntil) throw err;
+        say("Waiting for your Mac to come online… (it isn't listening yet; still trying, " + tries + ")");
+        await new Promise((ok) => setTimeout(ok, 15000));
+      }
+    }
+    if (!offer || offer.type !== "offer") throw new Error((offer && offer.error) || "Your Mac said no.");
+    // What kinds of network routes the Mac offered (for the message if it doesn't connect).
+    macRoutes = kinds(offer.sdp);
+    say("Connecting… (your Mac answered)");
+    pc = new RTCPeerConnection({ iceServers: offer.ice || [{ urls: "stun:stun.l.google.com:19302" }] });
+    const startedAt = Date.now();
+    giveUp = setTimeout(() => { if (!authed) end(diagnosis()); }, 30000);
+    pc.oniceconnectionstatechange = () => {
+      if (!pc || authed) return;
+      const st = pc.iceConnectionState;
+      if (st === "checking") say("Connecting… (finding a route to your Mac)");
+      else if (st === "connected" || st === "completed") say("Connecting… (route found, checking your password)");
+      else if (st === "failed") end(diagnosis());
+    };
+    pc.ontrack = (ev) => {
+      // Show each frame as soon as it arrives instead of buffering for smoothness.
+      try { ev.receiver.jitterBufferTarget = 0; } catch {}
+      try { ev.receiver.playoutDelayHint = 0; } catch {}
+      $("video").srcObject = ev.streams[0] || new MediaStream([ev.track]);
+    };
+    pc.ondatachannel = (ev) => { channel = ev.channel; wireChannel(password); };
+    pc.onconnectionstatechange = () => {
+      if (pc && pc.connectionState === "failed") end(authed ? "The connection to your Mac dropped." : diagnosis());
+      else if (pc && pc.connectionState === "closed") end("The connection to your Mac dropped.");
+    };
+    await pc.setRemoteDescription({ type: "offer", sdp: offer.sdp });
+    const answer = await pc.createAnswer();
+    await pc.setLocalDescription(answer);
+    await gathered(pc, 3000);
+    myRoutes = kinds(pc.localDescription.sdp);
+    await post({ type: "answer", sdp: pc.localDescription.sdp }, false);
+    $("password").value = "";
+  } catch (err) {
+    say(err.message || String(err), true);
+    $("go").disabled = false;
+    if (pc) { pc.close(); pc = null; }
+  }
+});
+
+function gathered(peer, ms) {
+  return new Promise((resolve) => {
+    if (peer.iceGatheringState === "complete") return resolve();
+    const done = () => { peer.removeEventListener("icegatheringstatechange", check); resolve(); };
+    const check = () => { if (peer.iceGatheringState === "complete") done(); };
+    peer.addEventListener("icegatheringstatechange", check);
+    setTimeout(done, ms);
+  });
+}
+
+function wireChannel(password) {
+  channel.onopen = () => {
+    say("Checking your password…");
+    channel.send(JSON.stringify({ t: "auth", p: password }));
+    password = "";
+  };
+  channel.onmessage = (ev) => {
+    const m = JSON.parse(ev.data);
+    if (m.t === "auth") {
+      if (!m.ok) return end(m.msg || "That password wasn't right.");
+      authed = true;
+      $("login").style.display = "none";
+      $("stage").classList.add("on");
+      $("video").focus();
+      goFullScreen();
+      statsTimer = setInterval(stats, 1000);
+      notice("Connected. Move to the top edge for the menu.", 3500);
+    } else if (m.t === "bye") {
+      end(m.msg || "Your Mac ended the session.");
+    } else if (m.t === "note") {
+      notice(m.msg);
+    }
+  };
+  channel.onclose = () => end("Disconnected.");
+}
+
+function end(text) {
+  if (!pc && !channel) return;   // already ended (the first reason wins)
+  clearTimeout(giveUp);
+  authed = false;
+  clearInterval(statsTimer);
+  try { channel && channel.close(); } catch {}
+  try { pc && pc.close(); } catch {}
+  pc = null; channel = null;
+  if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+  if (navigator.keyboard && navigator.keyboard.unlock) navigator.keyboard.unlock();
+  $("stage").classList.remove("on");
+  $("login").style.display = "flex";
+  $("go").disabled = false;
+  say(text, true);
+}
+
+// ---- Full screen, with the keyboard caught so ⌘-Tab-like keys go to the Mac (Chrome and Edge).
+async function goFullScreen() {
+  try {
+    await $("stage").requestFullscreen({ navigationUI: "hide" });
+    if (navigator.keyboard && navigator.keyboard.lock) await navigator.keyboard.lock();
+  } catch {}
+}
+$("fs").onclick = () => (document.fullscreenElement ? document.exitFullscreen() : goFullScreen());
+document.addEventListener("fullscreenchange", () => { $("fs").textContent = document.fullscreenElement ? "Exit full screen" : "Full screen"; });
+$("bye").onclick = () => { send({ t: "bye" }); end("You disconnected."); };
+let sharp = true;
+$("quality").onclick = () => { sharp = !sharp; $("quality").textContent = sharp ? "Sharp" : "Smooth"; send({ t: "quality", v: sharp ? "sharp" : "smooth" }); };
+const showKeys = () => ($("keys").textContent = "⌘ = Ctrl: " + (ctrlIsCmd ? "on" : "off"));
+$("keys").onclick = () => { ctrlIsCmd = !ctrlIsCmd; showKeys(); };
+showKeys();
+
+// The menu slides down when the pointer touches the top edge.
+let barHide = null;
+$("hotzone").addEventListener("mouseenter", () => { $("bar").classList.add("show"); clearTimeout(barHide); });
+$("bar").addEventListener("mouseleave", () => { barHide = setTimeout(() => $("bar").classList.remove("show"), 700); });
+
+async function stats() {
+  if (!pc) return;
+  const report = await pc.getStats();
+  let fps = 0, rtt = 0, w = 0, h = 0;
+  report.forEach((s) => {
+    if (s.type === "inbound-rtp" && s.kind === "video") { fps = s.framesPerSecond || 0; w = s.frameWidth || 0; h = s.frameHeight || 0; }
+    if (s.type === "candidate-pair" && s.state === "succeeded" && s.nominated) rtt = (s.currentRoundTripTime || 0) * 1000;
+  });
+  $("stat").textContent = `${w}×${h} · ${Math.round(fps)} fps · ${Math.round(rtt)} ms`;
+}
+
+// ---- Keyboard and mouse to the Mac.
+function send(m) { if (channel && channel.readyState === "open" && authed) channel.send(JSON.stringify(m)); }
+const video = $("video");
+
+// Where on the Mac's screen, 0–1 across and down, allowing for the black bars.
+function spot(ev) {
+  const r = video.getBoundingClientRect();
+  const vw = video.videoWidth || 16, vh = video.videoHeight || 9;
+  const scale = Math.min(r.width / vw, r.height / vh);
+  const w = vw * scale, h = vh * scale, left = r.left + (r.width - w) / 2, top = r.top + (r.height - h) / 2;
+  return { x: Math.min(1, Math.max(0, (ev.clientX - left) / w)), y: Math.min(1, Math.max(0, (ev.clientY - top) / h)) };
+}
+video.addEventListener("mousemove", (ev) => {
+  pendingMove = spot(ev);
+  const now = performance.now();
+  if (now - lastMove > 8) { lastMove = now; send({ t: "m", ...pendingMove }); pendingMove = null; }
+});
+setInterval(() => { if (pendingMove) { send({ t: "m", ...pendingMove }); pendingMove = null; } }, 16);
+video.addEventListener("mousedown", (ev) => { video.focus(); send({ t: "d", b: ev.button, c: ev.detail || 1, ...spot(ev), k: mods(ev) }); ev.preventDefault(); });
+video.addEventListener("mouseup", (ev) => { send({ t: "u", b: ev.button, c: ev.detail || 1, ...spot(ev), k: mods(ev) }); ev.preventDefault(); });
+video.addEventListener("contextmenu", (ev) => ev.preventDefault());
+video.addEventListener("wheel", (ev) => {
+  const unit = ev.deltaMode === 1 ? 16 : ev.deltaMode === 2 ? 400 : 1;
+  send({ t: "w", dx: ev.deltaX * unit, dy: ev.deltaY * unit });
+  ev.preventDefault();
+}, { passive: false });
+
+function mods(ev) {
+  let cmd = ev.metaKey, ctrl = ev.ctrlKey;
+  if (ctrlIsCmd) { cmd = ev.ctrlKey; ctrl = ev.metaKey; }
+  return (cmd ? 1 : 0) | (ev.shiftKey ? 2 : 0) | (ev.altKey ? 4 : 0) | (ctrl ? 8 : 0);
+}
+function key(ev, down) {
+  if (!authed || document.activeElement === $("password")) return;
+  let code = ev.code;
+  if (ctrlIsCmd) {
+    if (code === "ControlLeft") code = "MetaLeft"; else if (code === "ControlRight") code = "MetaRight";
+    else if (code === "MetaLeft" || code === "OSLeft") code = "ControlLeft"; else if (code === "MetaRight" || code === "OSRight") code = "ControlRight";
+  }
+  send({ t: down ? "kd" : "ku", c: code, k: mods(ev), r: ev.repeat ? 1 : 0 });
+  ev.preventDefault();
+}
+window.addEventListener("keydown", (ev) => key(ev, true), true);
+window.addEventListener("keyup", (ev) => key(ev, false), true);
+// Let go of every key and button if this window loses focus, so nothing gets stuck down on the Mac.
+window.addEventListener("blur", () => send({ t: "release" }));
+</script>
+</body>
+</html>
