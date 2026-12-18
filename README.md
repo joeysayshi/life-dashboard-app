@@ -19,6 +19,15 @@
 
 ## Install
 
+**With Homebrew:**
+
+```sh
+brew tap joeysayshi/tap && brew trust joeysayshi/tap
+brew install --cask joeysayshi/tap/life-dashboard
+```
+
+**Or by hand:**
+
 1. **[Download Life-Dashboard-mac.zip](https://github.com/joeysayshi/life-dashboard-app/releases/latest/download/Life-Dashboard-mac.zip)** and open it.
 2. Drag **Life Dashboard** into your **Applications** folder.
 3. The first time, **right-click it and choose Open**, then **Open** again. macOS asks because the app isn't from the App Store. After that it opens normally.
